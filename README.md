@@ -59,6 +59,6 @@ DWSIM can be used to explore and simulate industrial chemical processes, includi
 
 ---
 
-**Author:** Zoha  
+**Author:** Zoha Chartab Mohammadi 
 **Project:** Process Industries Map  
 **Repository:** chemsim-internship
